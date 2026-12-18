@@ -1,0 +1,128 @@
+{
+  "user_agents": {
+    "ipad": "Mozilla/5.0 (iPad; CPU OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Mobile/15E148 Safari/604.1",
+    "android_tab": "Mozilla/5.0 (Linux; Android 14; SM-X710) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+    "android_phone": "Mozilla/5.0 (Linux; Android 14; SM-F956B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36"
+  },
+  "obsolete_titles": [
+    "Sony Xperia 1 VI (19.5:9 / 21:9)",
+    "Sony Xperia 1 VI (21:9)"
+  ],
+  "devices": [
+    {
+      "title": "iPad Pro 12.9-inch (4:3)",
+      "type": "tablet",
+      "width": 1024,
+      "height": 1366,
+      "dpr": 2,
+      "user_agent": "ipad",
+      "default_orient": "vertical"
+    },
+    {
+      "title": "iPad Pro 13-inch M4 (4:3)",
+      "type": "tablet",
+      "width": 1032,
+      "height": 1376,
+      "dpr": 2,
+      "user_agent": "ipad",
+      "default_orient": "vertical"
+    },
+    {
+      "title": "iPad mini 6th/7th Gen (~3:2)",
+      "type": "tablet",
+      "width": 744,
+      "height": 1133,
+      "dpr": 2,
+      "user_agent": "ipad",
+      "default_orient": "vertical"
+    },
+    {
+      "title": "Galaxy Tab S9 11-inch (16:10)",
+      "type": "tablet",
+      "width": 800,
+      "height": 1280,
+      "dpr": 2,
+      "user_agent": "android_tab",
+      "default_orient": "vertical"
+    },
+    {
+      "title": "Galaxy Tab S9+ 12.4-inch (16:10)",
+      "type": "tablet",
+      "width": 876,
+      "height": 1400,
+      "dpr": 2,
+      "user_agent": "android_tab",
+      "default_orient": "vertical"
+    },
+    {
+      "title": "Galaxy Tab S9 Ultra 14.6-inch (16:10)",
+      "type": "tablet",
+      "width": 924,
+      "height": 1480,
+      "dpr": 2,
+      "user_agent": "android_tab",
+      "default_orient": "vertical"
+    },
+    {
+      "title": "Galaxy Z Fold 6 Cover (22:9)",
+      "type": "phone",
+      "width": 344,
+      "height": 882,
+      "dpr": 2.625,
+      "user_agent": "android_phone",
+      "default_orient": "vertical"
+    },
+    {
+      "title": "Pixel 9 Pro Fold Unfolded (~1:1)",
+      "type": "tablet",
+      "width": 853,
+      "height": 910,
+      "dpr": 2.625,
+      "user_agent": "android_tab",
+      "foldable": true,
+      "default_orient": "vertical"
+    },
+    {
+      "title": "Sony Xperia 1 VI (19.5:9)",
+      "type": "phone",
+      "width": 393,
+      "height": 851,
+      "dpr": 2.75,
+      "user_agent": "android_phone",
+      "default_orient": "vertical"
+    },
+    {
+      "title": "Surface Pro 9 (3:2)",
+      "type": "notebook",
+      "width": 960,
+      "height": 1440,
+      "dpr": 2,
+      "user_agent": "",
+      "touch": true,
+      "mobile": false,
+      "default_orient": "horizontal"
+    },
+    {
+      "title": "MacBook Pro 16-inch (16:10)",
+      "type": "notebook",
+      "width": 1117,
+      "height": 1728,
+      "dpr": 2,
+      "user_agent": "",
+      "touch": false,
+      "mobile": false,
+      "default_orient": "horizontal"
+    },
+    {
+      "title": "Odyssey G9 Super Ultrawide (32:9)",
+      "type": "notebook",
+      "width": 1440,
+      "height": 5120,
+      "dpr": 1,
+      "user_agent": "",
+      "touch": false,
+      "mobile": false,
+      "default_orient": "horizontal"
+    }
+  ]
+}
